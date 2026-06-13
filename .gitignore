@@ -1,0 +1,11 @@
+terraform.tfstate
+terraform.tfstate.backup
+.terraform/
+lambda_function.zip
+*.tfvars
+node_modules/
+.env
+.env.local
+dist/
+build/
+npm-debug.log
